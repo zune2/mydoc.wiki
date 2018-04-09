@@ -1,3 +1,5 @@
 = Welcome to the mydoc wiki!
 
 link:https://github.com/zune2/mydoc/wiki/Next-Page[Next Page]
+
+include::Embedded-Page[]
