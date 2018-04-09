@@ -1,1 +1,3 @@
 = Welcome to the mydoc wiki!
+
+link:"Next Page"[Next page]
