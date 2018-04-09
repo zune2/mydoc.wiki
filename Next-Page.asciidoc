@@ -11,6 +11,7 @@ Next page
 다음 페이지 입니다.                                                                                                                                                   
                                                                                                                                                                       
 .전체 txt를 page로 변경하기                                                                                                                                           
+[source,console]
 ----                                                                                                                                                                  
 asciidoctor *.txt                                                                                                                                                     
 ----  
